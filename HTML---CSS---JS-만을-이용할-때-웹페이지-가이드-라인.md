@@ -22,3 +22,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 ```
+
+# 4. CSS 폴더를 만든 후 CSS 파일 생성 후 연결
+```html
+<link rel="stylesheet" href="./css/index.css" />
+```
