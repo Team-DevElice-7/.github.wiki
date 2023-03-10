@@ -27,3 +27,10 @@
 ```html
 <link rel="stylesheet" href="./css/index.css" />
 ```
+이후 , css 파일의 body 태그에 기본 적용시킨다
+```html
+font-size: 16px;
+line-height: 1;
+font-family: 'Roboto', sans-serif;
+```
+
