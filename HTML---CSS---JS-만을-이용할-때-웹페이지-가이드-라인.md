@@ -35,4 +35,6 @@ font-family: 'Roboto', sans-serif;
 word-break: keep-all;
 ```
 
-# 5. HEADER 작업
+# 5. 이후 BODY 태그 안 작업 시작
+## A. <header> 영역
+
