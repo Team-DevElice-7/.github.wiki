@@ -37,4 +37,12 @@ word-break: keep-all;
 
 # 5. 이후 BODY 태그 안 작업 시작
 ### A. header 영역
+```html
+<header>
+  <!-- 화면 중앙에 컨텐츠를 보이게 하기 위함 -->
+  <div class="inner"> 
+    <!-- 기본구조 -->
+  </div>
+</header>
 
+```
