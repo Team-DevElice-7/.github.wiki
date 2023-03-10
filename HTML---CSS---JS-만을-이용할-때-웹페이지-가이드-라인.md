@@ -32,5 +32,6 @@
 font-size: 16px;
 line-height: 1;
 font-family: 'Roboto', sans-serif;
+word-break: keep-all;
 ```
 
