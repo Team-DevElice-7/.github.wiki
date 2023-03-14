@@ -11,3 +11,5 @@ ESLint : 문법 검사
 Korean Language Pack : 한글패치  
 Live Server : 브라우저 임시 페이지 , localhost로 보기  
 Prettier : 코드 이쁘게 자동으로 맞춰주기  
+
+4. [확장 프로그램 참고 사이트](https://www.hanl.tech/blog/vs-code-%ED%95%84%EC%88%98-%ED%99%95%EC%9E%A5-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8/)
